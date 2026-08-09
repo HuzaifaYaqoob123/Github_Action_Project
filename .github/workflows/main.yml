@@ -5,8 +5,8 @@ on:
     branches:
       - main
 
-  permissions:
-    contents: read
+permissions:
+  contents: read
 
 jobs:
   Build:
@@ -30,12 +30,12 @@ jobs:
       - name: Run test on main branch
         run: mvn test
 
-      - name: upload artifact 
-         uses: actions/uplaod-artifact@v4
-         with:
-           name: actionprofile-app
-           path: target/*.war
+      - name: upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: actionprofile-app
+          path: target/*.war
 
-       - name: Notify if build
-         if: failure()
-           run: echo "build failed"  
+      - name: Notify if build
+        if: failure()
+        run: echo "build failed"
