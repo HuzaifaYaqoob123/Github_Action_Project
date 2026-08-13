@@ -104,6 +104,7 @@ jobs:
   Build_And_Push_ECR:
     runs-on: ubuntu-latest
     needs: [Testing, Security_Scan]
+    environment: production
  
     steps:
       - name: Code checkout
