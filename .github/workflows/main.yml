@@ -125,7 +125,8 @@ jobs:
  
       - name: Build Docker image
         run: |
-          docker build -t $ECR_REGISTRY/$ECR_REPOSITORY:${{ github.sha }} \
+          docker build -f Docker-files/app/multistage/Dockerfile \
+                       -t $ECR_REGISTRY/$ECR_REPOSITORY:${{ github.sha }} \
                        -t $ECR_REGISTRY/$ECR_REPOSITORY:latest .
  
       - name: Push image to Amazon ECR
