@@ -70,7 +70,7 @@ jobs:
     steps:
       - name: Code Checkout
         uses: actions/checkout@v4
-        with:s
+        with:
           fetch-depth: 0
 
       - name: Run Trivy filesystem scan
