@@ -12,8 +12,8 @@ on:
   # schedule:
   #   - cron: "10 14 * * 1-5"
 
-permissions:
-  contents: read
+#permissions:
+ # contents: read
 
 jobs:
 
@@ -70,11 +70,11 @@ jobs:
     steps:
       - name: Code Checkout
         uses: actions/checkout@v4
-        with:
+        with:s
           fetch-depth: 0
 
       - name: Run Trivy filesystem scan
-        uses: aquasecurity/trivy-action@v0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: fs
           scan-ref: .
