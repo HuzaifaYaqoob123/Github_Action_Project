@@ -1,7 +1,7 @@
 # Prerequisites
 #
-- JDK 21 new bugfix branch
-- Maven 3.9
+- JDK 21
+- Maven 3 
 - MySQL 8
 
 # Technologies 
